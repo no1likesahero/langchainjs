@@ -37,9 +37,9 @@
     "tools"
   ],
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.18.2",
+    "@modelcontextprotocol/sdk": "^1.32.0",
     "debug": "^4.4.3",
-    "zod": "^3.25.76 || ^4"
+    "zod": "^4.6.6"
   },
   "peerDependencies": {
     "@langchain/core": "^1.0.0",
