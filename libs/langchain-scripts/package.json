@@ -45,7 +45,7 @@
     "@rollup/wasm-node": "^4.19.0",
     "axios": "^1.6.7",
     "commander": "^11.1.0",
-    "glob": "^10.3.10",
+    "glob": "^14.0.6",
     "lodash": "^4.17.21",
     "rimraf": "^5.0.1",
     "rollup": "^4.5.2",
